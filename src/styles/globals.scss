@@ -1,0 +1,13 @@
+:root { --bg:#0b0f14; --card:#0f1620; --txt:#e5eef7; --muted:#9bb0c3; --acc:#5aa9ff; }
+* { box-sizing: border-box; }
+html,body,#__next { height: 100%; }
+body { margin:0; background:var(--bg); color:var(--txt); font:14px/1.5 ui-sans-serif,system-ui,Segoe UI,Roboto,Ubuntu,"Noto Sans",sans-serif; }
+.container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+.card { background:var(--card); border:1px solid #16202c; border-radius:14px; padding:16px; box-shadow:0 6px 30px rgba(0,0,0,.25); }
+h1,h2 { margin:0 0 12px; }
+button { border:0; padding:10px 14px; border-radius:12px; background:var(--acc); color:#02121f; font-weight:700; cursor:pointer; }
+input,select { background:#0c121a; border:1px solid #1f2a38; color:var(--txt); padding:10px; border-radius:10px; }
+table { width:100%; border-collapse: collapse; }
+th,td { border-bottom:1px solid #1c2634; padding:10px; text-align:left; }
+.badge { padding:2px 8px; border-radius: 999px; background:#142134; color:#9bd1ff; font-size:12px; }
+.row { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
